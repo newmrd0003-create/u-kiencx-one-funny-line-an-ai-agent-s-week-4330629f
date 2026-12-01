@@ -16,10 +16,10 @@ zero sleep, and a human who still asks if it had a nice weekend.
 ## Run
 
 ```bash
-python3 main.py
+node main.ts
 ```
 
 Writes the entry to `/output/entry.txt` (UTF-8, one line, 117 characters)
-and validates the exact bytes read back from disk. `main.py` is deterministic
+and validates the exact bytes read back from disk. `main.ts` is deterministic
 and uses no network; `validate()` checks the entry is 1–160 characters,
-exactly one line, not whitespace only.
+exactly one line, not whitespace only. Runs on Node 22.
